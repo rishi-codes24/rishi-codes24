@@ -16,7 +16,7 @@ I build web and mobile projects to solve practical problems and keep learning by
 ### Personal Portfolio
 A responsive portfolio built with React, Vite, Tailwind CSS, and Framer Motion.
 
-[Live site](https://portfolio-mu-ecru-xfio60hqwt.vercel.app) · [Source code](https://github.com/rishi-codes24/portfolio)
+[Live site](https://rishi-codes24.github.io/portfolio/) · [Source code](https://github.com/rishi-codes24/portfolio)
 
 ## Find me
 
