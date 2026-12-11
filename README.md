@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Rishi Kashyap 👋
 
-<!--
-**rishi-codes24/rishi-codes24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**BCA student · Developer · Delhi, India**
 
-Here are some ideas to get you started:
+I build web and mobile projects to solve practical problems and keep learning by shipping real work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech I work with
+
+- **Frontend:** JavaScript, React, HTML, CSS, Tailwind CSS
+- **Mobile:** Flutter and Dart
+- **Programming:** Python, Java, C
+- **Exploring:** Node.js, NestJS, Prisma, and PostgreSQL
+
+## Featured work
+
+### Personal Portfolio
+A responsive portfolio built with React, Vite, Tailwind CSS, and Framer Motion.
+
+[Live site](https://portfolio-mu-ecru-xfio60hqwt.vercel.app) · [Source code](https://github.com/rishi-codes24/portfolio)
+
+## Find me
+
+[LinkedIn](https://www.linkedin.com/in/rishi-kashyap-68617030a/) · [GitHub](https://github.com/rishi-codes24)
