@@ -23,6 +23,10 @@ A responsive portfolio built with React, Vite, Tailwind CSS, and Framer Motion.
 
 [Live site](https://rishi-codes24.github.io/portfolio/) · [Source code](https://github.com/rishi-codes24/portfolio)
 
+## Small website projects
+
+I’m open to small, clearly scoped website projects for local businesses. [Message me on LinkedIn](https://www.linkedin.com/in/rishi-kashyap-68617030a/).
+
 ## Find me
 
 [LinkedIn](https://www.linkedin.com/in/rishi-kashyap-68617030a/) · [GitHub](https://github.com/rishi-codes24)
