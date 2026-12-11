@@ -13,6 +13,11 @@ I build web and mobile projects to solve practical problems and keep learning by
 
 ## Featured work
 
+### Local Business Site Kit — Demo
+A responsive food-business website demo with an editable menu, category filters, and a WhatsApp order basket. Sample business details and prices are clearly marked.
+
+[Live demo](https://rishi-codes24.github.io/local-business-site-kit/) · [Source code](https://github.com/rishi-codes24/local-business-site-kit)
+
 ### Personal Portfolio
 A responsive portfolio built with React, Vite, Tailwind CSS, and Framer Motion.
 
